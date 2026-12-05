@@ -7,7 +7,7 @@
   <meta name="description" content="Chic Frisørteam på Nesttun i Bergen. Klipp, farge, striper og bryn for dame og herre. Bestill time på nett.">
   <!-- UTKAST: fjern linjen under før lansering, slik at siden kan finnes i Google -->
   <meta name="robots" content="noindex, nofollow">
-  <meta name="theme-color" content="#000000">
+  <meta name="theme-color" content="#f2eee8">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
   <script src="main.js" defer></script>
@@ -21,58 +21,52 @@
   <header class="top">
     <a class="brand" href="#hjem"><span class="brand-script">Chic</span> Frisørteam</a>
     <nav aria-label="Hovedmeny">
-      <a href="#om">Om oss</a>
       <a href="#priser">Priser</a>
+      <a href="#om">Om oss</a>
       <a href="#kontakt">Kontakt</a>
     </nav>
     <a class="btn btn-small" href="https://chicfrisorteam.no/behandlinger" target="_blank" rel="noopener">Bestill time</a>
   </header>
 
   <main id="innhold">
-    <section class="hero" id="hjem">
-      <h1>
-        <img src="assets/logo.png" width="448" height="391" alt="Chic Frisørteam – Dame &amp; Herre">
-      </h1>
-      <p class="lead">Din frisør i hjertet av Nesttun. Klipp, farge og bryn for både dame og herre.</p>
-      <div class="actions">
-        <a class="btn" href="https://chicfrisorteam.no/behandlinger" target="_blank" rel="noopener">Bestill time på nett</a>
-        <a class="btn btn-ghost" href="tel:+4755130960">Ring 55 13 09 60</a>
+    <section class="hero wrap" id="hjem">
+      <div class="hero-text">
+        <p class="pill"><span class="dot"></span> Frisør på Nesttun · Dame &amp; Herre</p>
+        <h1>Hår som<br><em>kler deg.</em></h1>
+        <p class="lead">Din frisør i hjertet av Nesttun. Klipp, farge og bryn for både dame og herre.</p>
+        <div class="actions">
+          <a class="btn" href="https://chicfrisorteam.no/behandlinger" target="_blank" rel="noopener">Bestill time på nett <span aria-hidden="true">→</span></a>
+          <a class="btn btn-ghost" href="#priser">Se priser</a>
+        </div>
       </div>
-      <p class="where">Østre Nesttunvegen 2 · 5221 Nesttun</p>
+      <div class="logo-tile">
+        <img src="assets/logo.png" width="448" height="391" alt="Chic Frisørteam – Dame &amp; Herre">
+      </div>
     </section>
+
+    <div class="info wrap">
+      <a class="tile tile-accent" href="#kontakt"><span>I dag</span><strong id="today">Se åpningstider</strong></a>
+      <a class="tile" href="https://www.google.com/maps/search/?api=1&amp;query=%C3%98stre+Nesttunvegen+2%2C+5221+Nesttun" target="_blank" rel="noopener"><span>Adresse ↗</span><strong>Østre Nesttunvegen 2</strong></a>
+      <a class="tile" href="tel:+4755130960"><span>Ring oss ↗</span><strong>55 13 09 60</strong></a>
+    </div>
 
     <div class="ticker" aria-hidden="true">
       <div>
-        <span>Dameklipp ✂ Herreklipp ✂ Farge ✂ Striper ✂ Bryn ✂ Ny frisyre ✂&nbsp;</span>
-        <span>Dameklipp ✂ Herreklipp ✂ Farge ✂ Striper ✂ Bryn ✂ Ny frisyre ✂&nbsp;</span>
+        <span>Dameklipp ✦ Herreklipp ✦ Farge ✦ Striper ✦ Bryn ✦ Ny frisyre ✦&nbsp;</span>
+        <span>Dameklipp ✦ Herreklipp ✦ Farge ✦ Striper ✦ Bryn ✦ Ny frisyre ✦&nbsp;</span>
       </div>
     </div>
 
-    <section class="section about reveal" id="om">
-      <figure class="photo">
-        <div class="photo-crop">
-          <img src="assets/team.webp" width="676" height="451" loading="lazy" alt="Tre fra teamet foran produkthyllene i salongen på Nesttun">
-        </div>
-        <figcaption>Velkommen inn til oss</figcaption>
-      </figure>
-      <div>
-        <p class="kicker">Om oss</p>
-        <h2>Et team som tar seg tid til deg</h2>
-        <p>Chic Frisørteam er en frisørsalong på Nesttun i Bergen. Enten du skal ha en rask herreklipp, ny farge eller en helt ny frisyre, er du velkommen hos oss.</p>
-        <p>I salongen finner du også hårpleieprodukter, blant annet fra Kérastase, så du kan ta vare på resultatet hjemme.</p>
-        <ul class="tags">
-          <li>Dame &amp; Herre</li>
-          <li>Timebestilling på nett</li>
-          <li>Hårpleieprodukter</li>
-        </ul>
+    <section class="section wrap prices reveal" id="priser">
+      <div class="prices-head">
+        <p class="kicker">Tjenester</p>
+        <h2>Velg det som passer deg</h2>
+        <div class="tabs" role="group" aria-label="Velg kategori"><button type="button" aria-controls="panel-0" aria-pressed="true">Dame</button><button type="button" aria-controls="panel-1" aria-pressed="false">Herre</button><button type="button" aria-controls="panel-2" aria-pressed="false">Farge &amp; bryn</button></div>
+        <p class="note">Prisene er veiledende og avhenger av hårlengde og behandling. Et lite hygienetillegg kommer i tillegg.</p>
+        <a class="btn" href="https://chicfrisorteam.no/behandlinger" target="_blank" rel="noopener">Se alle behandlinger <span aria-hidden="true">→</span></a>
       </div>
-    </section>
-
-    <section class="section reveal" id="priser">
-      <p class="kicker">Tjenester</p>
-      <h2>Priser</h2>
-      <div class="cards">
-        <article class="card">
+      <div class="panels">
+        <article class="panel" id="panel-0">
           <h3>Dame</h3>
           <dl>
             <div><dt>Dameklipp</dt><dd>fra 850 kr</dd></div>
@@ -80,7 +74,7 @@
             <div><dt>Luggklipp</dt><dd>150–200 kr</dd></div>
           </dl>
         </article>
-        <article class="card">
+        <article class="panel" id="panel-1">
           <h3>Herre</h3>
           <dl>
             <div><dt>Herreklipp, kort</dt><dd>fra 390 kr</dd></div>
@@ -88,7 +82,7 @@
             <div><dt>Skjeggtrim</dt><dd>fra 160 kr</dd></div>
           </dl>
         </article>
-        <article class="card">
+        <article class="panel" id="panel-2">
           <h3>Farge &amp; bryn</h3>
           <dl>
             <div><dt>Bunnfarge</dt><dd>fra 1 200 kr</dd></div>
@@ -97,12 +91,32 @@
           </dl>
         </article>
       </div>
-      <p class="note">Prisene er veiledende og avhenger av hårlengde og behandling. Et lite hygienetillegg kommer i tillegg.</p>
-      <p class="center"><a class="btn" href="https://chicfrisorteam.no/behandlinger" target="_blank" rel="noopener">Se alle behandlinger og bestill</a></p>
     </section>
 
-    <section class="section contact reveal" id="kontakt">
-      <div>
+    <section class="section wrap reveal" id="om">
+      <div class="about">
+        <figure class="photo">
+          <div class="photo-crop">
+            <img src="assets/team.webp" width="676" height="451" loading="lazy" alt="Tre fra teamet foran produkthyllene i salongen på Nesttun">
+          </div>
+          <figcaption>Velkommen inn til oss</figcaption>
+        </figure>
+        <div>
+          <p class="kicker">Om oss</p>
+          <h2>Et team som tar seg tid til deg</h2>
+          <p>Chic Frisørteam er en frisørsalong på Nesttun i Bergen. Enten du skal ha en rask herreklipp, ny farge eller en helt ny frisyre, er du velkommen hos oss.</p>
+          <p>I salongen finner du også hårpleieprodukter, blant annet fra Kérastase, så du kan ta vare på resultatet hjemme.</p>
+          <ul class="tags">
+            <li>Dame &amp; Herre</li>
+            <li>Timebestilling på nett</li>
+            <li>Hårpleieprodukter</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap contact reveal" id="kontakt">
+      <div class="card">
         <p class="kicker">Kontakt</p>
         <h2>Finn oss på Nesttun</h2>
         <address>
@@ -112,7 +126,7 @@
         </address>
         <p><a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=%C3%98stre+Nesttunvegen+2%2C+5221+Nesttun" target="_blank" rel="noopener">Vis veibeskrivelse</a></p>
       </div>
-      <div class="card hours">
+      <div class="card card-dark hours">
         <h3>Åpningstider</h3>
         <dl>
           <div data-days="1"><dt>Mandag</dt><dd>09–18</dd></div>
@@ -126,7 +140,7 @@
       </div>
     </section>
 
-    <section class="cta reveal">
+    <section class="cta wrap reveal">
       <h2>Klar for en ny stil?</h2>
       <a class="btn" href="https://chicfrisorteam.no/behandlinger" target="_blank" rel="noopener">Bestill time</a>
     </section>

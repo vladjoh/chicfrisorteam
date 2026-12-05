@@ -1,7 +1,24 @@
 // Marker dagens åpningstid (norsk tid)
 const weekday = new Intl.DateTimeFormat("en-US", { weekday: "short", timeZone: "Europe/Oslo" }).format(new Date());
 const dayNumber = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].indexOf(weekday);
-document.querySelector(`[data-days="${dayNumber}"]`)?.classList.add("today");
+const today = document.querySelector(`[data-days="${dayNumber}"]`);
+if (today) {
+  today.classList.add("today");
+  const hours = today.querySelector("dd").textContent;
+  document.getElementById("today").textContent = hours === "Stengt" ? "Stengt" : `Åpent ${hours}`;
+}
+
+// Faner i prislisten (uten JavaScript vises alle kategoriene)
+const tabs = [...document.querySelectorAll(".tabs button")];
+function showPanel(selected) {
+  for (const tab of tabs) {
+    tab.setAttribute("aria-pressed", String(tab === selected));
+    document.getElementById(tab.getAttribute("aria-controls")).hidden = tab !== selected;
+  }
+}
+tabs.forEach((tab) => tab.addEventListener("click", () => showPanel(tab)));
+document.documentElement.classList.add("has-tabs");
+showPanel(tabs[0]);
 
 document.getElementById("year").textContent = new Date().getFullYear();
 
