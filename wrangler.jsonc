@@ -1,0 +1,8 @@
+{
+  // Cloudflare Workers (statiske filer). Publiser med: npx wrangler deploy
+  "name": "chicfrisorteam",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./docs"
+  }
+}
